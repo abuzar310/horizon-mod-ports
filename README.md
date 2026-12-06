@@ -28,6 +28,10 @@ cargo horizon-mod check target/horizon-mod/<id>.hmod
 cargo test
 ```
 
+## Contributing
+
+Help is welcome: new mods, fixes, tests, translations and docs. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Licence
 
 Each mod folder has its own `LICENSE`. Code written here is MIT unless the folder says otherwise.
